@@ -1,0 +1,18 @@
+>> For fidt time
+git config --global user.name "arfiashabeer03-oss"
+
+git config --global user.email "arfia.shabeer03@gmail.com"
+
+git config --global colour.ui auto
+
+>>Mandotory commands:
+git init 
+
+>>Remoteconnection for application
+git remote add origin https://github.com/arfiashabeer03-oss/GitDemo.git
+go to github >> code>> https>> copy in paste above
+
+by above this we successfull created connection from local editor to github
+
+pull request
+git pull origin main
